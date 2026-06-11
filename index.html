@@ -40,6 +40,11 @@
   "description": "Persönlicher Friseursalon in der Klever Innenstadt: Damen- & Mädchenhaarschnitte, Coloration, Hochsteckfrisuren und Brautstyling. Inhaberin Imen Bchir berät auf Deutsch und Arabisch.",
   "founder": "Imen Bchir",
   "priceRange": "€€",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "22"
+  },
   "telephone": "+49 163 3923963",
   "address": {
     "@type": "PostalAddress",
@@ -481,7 +486,15 @@ footer{background:var(--espresso);color:rgba(248,241,234,.72);padding:60px 0 30p
   padding:26px 24px;box-shadow:0 16px 40px -26px rgba(43,33,29,.5)}
 .review-card .rc-stars{color:#e3b341;letter-spacing:2px;font-size:1.05rem;margin-bottom:10px}
 .review-card .rc-text{color:var(--text);font-size:1rem;line-height:1.6;margin-bottom:16px;font-style:italic}
-.review-card .rc-foot{display:flex;align-items:center;gap:9px;font-size:.86rem;color:var(--muted)}
+.review-card .rc-foot{display:flex;align-items:center;gap:10px;font-size:.86rem;color:var(--muted)}
+.review-card .rc-who{display:flex;flex-direction:column;line-height:1.25}
+.review-card .rc-name{color:var(--espresso);font-weight:600;font-size:.92rem}
+.review-card .rc-foot small{color:var(--muted);font-size:.76rem}
+.btn-google{background:#fff;color:var(--text);border:1px solid rgba(43,33,29,.18);
+  box-shadow:0 12px 30px -16px rgba(43,33,29,.5);text-transform:none;letter-spacing:.02em}
+.btn-google:hover{border-color:var(--gold);color:var(--espresso)}
+.btn-google .rc-g{width:22px;height:22px}
+.btn-google::after{display:none}
 .review-card .rc-g{display:inline-flex;width:24px;height:24px;border-radius:50%;background:#fff;
   border:1px solid #e6e6e6;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .review-card .rc-g b{font-family:Arial,sans-serif;font-size:1rem;font-weight:700;
@@ -647,41 +660,58 @@ footer{background:var(--espresso);color:rgba(248,241,234,.72);padding:60px 0 30p
       <span class="eyebrow">Das sagen meine Kundinnen</span>
       <h2 style="font-size:clamp(2rem,4vw,2.9rem);color:var(--espresso)">Top bewertet auf Google</h2>
       <div class="gstars" aria-label="Fünf Sterne">★★★★★</div>
-      <p class="grate"><span class="placeholder">[Gesamtbewertung &amp; Anzahl der Google-Rezensionen hier eintragen]</span></p>
+      <p class="grate"><strong>4,9</strong>&nbsp;★ aus 22 Google-Rezensionen</p>
     </div>
   </div>
   <div class="review-marquee">
     <div class="review-track">
       <div class="review-card">
         <div class="rc-stars">★★★★★</div>
-        <p class="rc-text">„Super freundliche und ehrliche Beratung. Ich gehe immer zufrieden nach Hause.“</p>
-        <div class="rc-foot"><span class="rc-g"><b>G</b></span> Google-Bewertung</div>
+        <p class="rc-text">„Ich war beim Friseur und habe mich dort total wohlgefühlt! Die Atmosphäre, die Produkte, der Service: einfach perfekt! ✨ Ich würde auf jeden Fall wieder hingehen! 💕“</p>
+        <div class="rc-foot"><span class="rc-g"><b>G</b></span><span class="rc-who"><b class="rc-name">Khalat Yousef</b><small>vor 7 Monaten · Google</small></span></div>
       </div>
       <div class="review-card">
         <div class="rc-stars">★★★★★</div>
-        <p class="rc-text">„Meine neue Haarfarbe ist genau so geworden wie besprochen. Sehr glücklich!“</p>
-        <div class="rc-foot"><span class="rc-g"><b>G</b></span> Google-Bewertung</div>
+        <p class="rc-text">„Ich bin sehr zufrieden mit diesem Salon. Die Damen sind sehr hilfsbereit und freundlich. Ich werde hier immer hervorragend bedient, es ist mein Stammfriseur in Kleve.“</p>
+        <div class="rc-foot"><span class="rc-g"><b>G</b></span><span class="rc-who"><b class="rc-name">Amina X.</b><small>Lokaler Reiseführer · Google</small></span></div>
       </div>
       <div class="review-card">
         <div class="rc-stars">★★★★★</div>
-        <p class="rc-text">„Man nimmt sich richtig Zeit und geht auf jeden Wunsch ein.“</p>
-        <div class="rc-foot"><span class="rc-g"><b>G</b></span> Google-Bewertung</div>
+        <p class="rc-text">„Nach langer Suche habe ich endlich meine Friseurin gefunden. Imen und ihr Team sind immer sehr freundlich und zuvorkommend. Ich komme sehr gerne wieder.“</p>
+        <div class="rc-foot"><span class="rc-g"><b>G</b></span><span class="rc-who"><b class="rc-name">Vesna Arts</b><small>vor 7 Monaten · Google</small></span></div>
       </div>
       <div class="review-card">
         <div class="rc-stars">★★★★★</div>
-        <p class="rc-text">„Tolles Ergebnis bei meiner Hochsteckfrisur zur Hochzeit. Absolute Empfehlung.“</p>
-        <div class="rc-foot"><span class="rc-g"><b>G</b></span> Google-Bewertung</div>
+        <p class="rc-text">„Imen ist wirklich fantastisch. Dank ihrer großartigen Arbeit hat sie meine Naturlocken wieder zum Leben erweckt. Vielen Dank nochmal und bis zum nächsten Mal! 👍🫶“</p>
+        <div class="rc-foot"><span class="rc-g"><b>G</b></span><span class="rc-who"><b class="rc-name">Alexandra Grun</b><small>Lokaler Reiseführer · Google</small></span></div>
       </div>
       <div class="review-card">
         <div class="rc-stars">★★★★★</div>
-        <p class="rc-text">„Sehr gepflegtes Studio und eine herzliche Atmosphäre. Komme gerne wieder.“</p>
-        <div class="rc-foot"><span class="rc-g"><b>G</b></span> Google-Bewertung</div>
+        <p class="rc-text">„Imen hat ein Herz und eine Hand aus Gold, selbst die Kleinsten fühlen sich bei ihr wohl! Ob Haare, Styling, Hochsteckfrisur oder Make-up, alles ist immer erstklassig. Ich kann sie jedem wärmstens empfehlen! ❤️“</p>
+        <div class="rc-foot"><span class="rc-g"><b>G</b></span><span class="rc-who"><b class="rc-name">Hülya Demirli</b><small>vor 7 Monaten · Google</small></span></div>
+      </div>
+      <div class="review-card">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-text">„Kurzfristig online einen Termin gebucht und es hat super geklappt. Imen hat mir einen tollen Kurzhaarschnitt verpasst, der mir perfekt steht. Jetzt fühle ich mich wieder wohl in meiner Haut.“</p>
+        <div class="rc-foot"><span class="rc-g"><b>G</b></span><span class="rc-who"><b class="rc-name">Inis Klimki</b><small>Lokaler Reiseführer · Google</small></span></div>
+      </div>
+      <div class="review-card">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-text">„Sehr schön! Ich komme wieder. Danke, Imen!“</p>
+        <div class="rc-foot"><span class="rc-g"><b>G</b></span><span class="rc-who"><b class="rc-name">Mira Kuczyński</b><small>vor 6 Monaten · Google</small></span></div>
+      </div>
+      <div class="review-card">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-text">„Großartig! Absolut empfehlenswert!“</p>
+        <div class="rc-foot"><span class="rc-g"><b>G</b></span><span class="rc-who"><b class="rc-name">Sandra Werner</b><small>vor einem Jahr · Google</small></span></div>
       </div>
     </div>
   </div>
-  <p class="center" style="margin-top:28px;font-size:.85rem;color:var(--muted)">
-    <span class="placeholder">Platzhalter: Hier erscheinen Ihre echten Google-Rezensionen.</span>
-  </p>
+  <div class="center" style="margin-top:36px">
+    <a class="btn btn-google" href="https://www.google.com/maps?cid=1465223164956355167" target="_blank" rel="noopener">
+      <span class="rc-g"><b>G</b></span> Alle Bewertungen auf Google ansehen
+    </a>
+  </div>
 </section>
 
 <!-- ============================ ÖFFNUNGSZEITEN + KONTAKT ============================ -->
