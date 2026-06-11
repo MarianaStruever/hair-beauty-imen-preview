@@ -314,13 +314,34 @@ footer{background:var(--espresso);color:rgba(248,241,234,.72);padding:60px 0 30p
   font-size:.78rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;padding:40px 18px 16px}
 .about-portrait .tag b{color:var(--gold);font-weight:500}
 
-/* Service-Karten: dunkler Hover für mehr Eleganz */
-.svc{border-color:rgba(43,33,29,.12)}
-.svc:hover{background:var(--espresso);border-color:var(--espresso)}
-.svc:hover h3{color:var(--cream)}
-.svc:hover p{color:rgba(248,241,234,.75)}
-.svc:hover .svc-ico{background:rgba(194,160,107,.15);border-color:var(--gold)}
-.svc:hover .svc-ico svg{stroke:var(--gold)}
+/* ---------- HERO-BUTTONS: dunkel, golden, kompakt & rund ---------- */
+.hero .cta-row .btn{
+  background:linear-gradient(180deg,#3c302a 0%,#2b211d 100%);
+  color:var(--gold);border:1.5px solid rgba(194,160,107,.55);
+  box-shadow:0 12px 28px -14px rgba(43,33,29,.8);
+  padding:15px 28px;gap:9px}
+.hero .cta-row .btn svg{fill:var(--gold)}
+.hero .cta-row .btn:hover{transform:translateY(-2px);border-color:var(--gold);
+  background:linear-gradient(180deg,#473930 0%,#332620 100%);color:#f4e4c6}
+.hero .cta-row .btn:hover svg{fill:#f4e4c6}
+
+/* ---------- ÜBER-MICH BADGES: dunkle Pillen mit Gold ---------- */
+.badge{background:linear-gradient(180deg,#3c302a 0%,#2b211d 100%);border:1px solid rgba(194,160,107,.5);
+  color:var(--gold);border-radius:50px;padding:11px 20px;font-weight:500;
+  box-shadow:0 8px 20px -12px rgba(43,33,29,.7)}
+.badge svg{fill:var(--gold)}
+
+/* ---------- LEISTUNGSKARTEN: dunkel, bei Klick/Hover hell ---------- */
+.svc{background:var(--espresso);border-color:rgba(194,160,107,.28);cursor:pointer}
+.svc h3{color:var(--cream)}
+.svc p{color:rgba(248,241,234,.78)}
+.svc-ico{background:rgba(194,160,107,.12);border-color:rgba(194,160,107,.4)}
+.svc-ico svg{stroke:var(--gold)}
+.svc:hover,.svc:focus,.svc.is-active{background:var(--white);border-color:rgba(194,160,107,.3);outline:none}
+.svc:hover h3,.svc:focus h3,.svc.is-active h3{color:var(--espresso)}
+.svc:hover p,.svc:focus p,.svc.is-active p{color:var(--muted)}
+.svc:hover .svc-ico,.svc:focus .svc-ico,.svc.is-active .svc-ico{background:var(--cream);border-color:var(--blush)}
+.svc:hover .svc-ico svg,.svc:focus .svc-ico svg,.svc.is-active .svc-ico svg{stroke:var(--gold-deep)}
 
 /* ---------- DUNKLE STATEMENT-SEKTION mit Salon-Foto ---------- */
 .statement{
@@ -354,8 +375,8 @@ footer{background:var(--espresso);color:rgba(248,241,234,.72);padding:60px 0 30p
   .hero{min-height:auto;padding:54px 22px 64px}
   .hero .tagline{font-size:1.15rem}
   .hero .loc{font-size:.88rem;letter-spacing:.16em}
-  .btn{font-size:.95rem;padding:15px 26px;width:100%;justify-content:center}
-  .cta-row{width:100%}
+  .btn{font-size:.92rem;padding:14px 24px}
+  .cta-row{gap:12px}
   .about p,.gallery p,.services .center p,.svc p{font-size:1.05rem}
   .badge{font-size:.92rem}
   .hours-list li,.info-box .line div{font-size:1.05rem}
@@ -395,11 +416,11 @@ footer{background:var(--espresso);color:rgba(248,241,234,.72);padding:60px 0 30p
     <div class="cta-row">
       <a class="btn btn-wa" href="https://wa.me/491633923963?text=Hallo%20Imen%2C%20ich%20m%C3%B6chte%20gerne%20einen%20Termin%20vereinbaren." target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.755zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.521.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.074-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-        Termin per WhatsApp
+        WhatsApp
       </a>
       <a class="btn btn-gold" href="tel:+491633923963">
         <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        Jetzt anrufen
+        Anrufen
       </a>
     </div>
   </div>
@@ -416,8 +437,8 @@ footer{background:var(--espresso);color:rgba(248,241,234,.72);padding:60px 0 30p
       <span class="eyebrow">Über mich</span>
       <h2>Herzlich willkommen bei Imen</h2>
       <hr class="h-line">
-      <p>Mein Name ist <strong>Imen Bchir</strong> – und in meinem Salon mitten in der Klever Innenstadt dreht sich alles um Sie. Nach vielen Jahren als Friseurin habe ich mir einen Herzenswunsch erfüllt und meinen <strong>eigenen Salon</strong> eröffnet, um meine Kundinnen ganz persönlich und in Ruhe zu betreuen.</p>
-      <p>Bei mir sind Sie keine Nummer: Ich nehme mir die <strong>Zeit für eine ehrliche Beratung</strong>, höre genau zu und finde gemeinsam mit Ihnen den Look, der zu Ihnen passt – ob alltagstauglicher Schnitt, frische Farbe oder festliche Frisur für Ihren großen Tag.</p>
+      <p>Mein Name ist <strong>Imen Bchir</strong> und in meinem Salon mitten in der Klever Innenstadt dreht sich alles um Sie. Nach vielen Jahren als Friseurin habe ich mir einen Herzenswunsch erfüllt und meinen <strong>eigenen Salon</strong> eröffnet, um meine Kundinnen ganz persönlich und in Ruhe zu betreuen.</p>
+      <p>Bei mir sind Sie keine Nummer. Ich nehme mir die <strong>Zeit für eine ehrliche Beratung</strong>, höre genau zu und finde gemeinsam mit Ihnen den Look, der zu Ihnen passt: ob alltagstauglicher Schnitt, frische Farbe oder festliche Frisur für Ihren großen Tag.</p>
       <div class="badges">
         <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>Persönliche Einzelbetreuung</span>
         <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 2L4 5v6c0 5.55 3.84 10.74 8 12 4.16-1.26 8-6.45 8-12V5l-8-3z"/></svg>Beratung auf Deutsch &amp; Arabisch</span>
@@ -444,41 +465,41 @@ footer{background:var(--espresso);color:rgba(248,241,234,.72);padding:60px 0 30p
       <span class="eyebrow">Was ich für Sie tue</span>
       <h2 style="font-size:clamp(2rem,4vw,2.9rem);color:var(--espresso)">Meine Leistungen</h2>
       <hr class="h-line">
-      <p style="max-width:600px;margin:0 auto;color:var(--muted)">Vom klassischen Schnitt bis zur festlichen Hochsteckfrisur – alles aus einer Hand, abgestimmt auf Ihren Typ und Ihre Haare.</p>
+      <p style="max-width:600px;margin:0 auto;color:var(--muted)">Vom klassischen Schnitt bis zur festlichen Hochsteckfrisur. Alles aus einer Hand, abgestimmt auf Ihren Typ und Ihre Haare.</p>
     </div>
     <div class="svc-grid">
-      <div class="svc">
+      <div class="svc" tabindex="0">
         <div class="svc-ico"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.5 15.5M14.5 9.5L20 20"/></svg></div>
         <h3>Schneiden</h3>
-        <p>Damen- &amp; Mädchenhaarschnitte – moderne, typgerechte Schnitte mit individueller Beratung.</p>
+        <p>Damen- und Mädchenhaarschnitte: moderne, typgerechte Schnitte mit individueller Beratung.</p>
       </div>
-      <div class="svc">
+      <div class="svc" tabindex="0">
         <div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M4 12c0-4 3.5-7 8-7s8 3 8 7M3 12h18M6 12c0 3.5 2.7 6 6 6s6-2.5 6-6"/></svg></div>
         <h3>Waschen &amp; Föhnen</h3>
         <p>Pflegende Haarwäsche und professionelles Styling für glänzendes, gesundes Haar.</p>
       </div>
-      <div class="svc">
+      <div class="svc" tabindex="0">
         <div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M12 3c-4 5-6 8-6 11a6 6 0 0012 0c0-3-2-6-6-11z"/></svg></div>
         <h3>Färben &amp; Coloration</h3>
-        <p>Neue Farbe, Auffrischung oder ein kompletter Wechsel – für ein strahlendes Ergebnis.</p>
+        <p>Neue Farbe, Auffrischung oder ein kompletter Wechsel für ein strahlendes Ergebnis.</p>
       </div>
-      <div class="svc">
+      <div class="svc" tabindex="0">
         <div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M12 4a4 4 0 014 4c0 2-1.5 3-1.5 5h-5C9.5 11 8 10 8 8a4 4 0 014-4zM9.5 15h5M10 18h4"/></svg></div>
         <h3>Hochsteckfrisuren</h3>
         <p>Elegante Steckfrisuren, die Ihren besonderen Anlass perfekt in Szene setzen.</p>
       </div>
-      <div class="svc">
+      <div class="svc" tabindex="0">
         <div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4L12 17l-6.3 4.4L8 14 2 9.4h7.6z"/></svg></div>
         <h3>Braut- &amp; Anlassstyling</h3>
-        <p>Ihr großer Tag verdient den perfekten Look – Brautfrisuren &amp; Styling für jeden Festtag.</p>
+        <p>Ihr großer Tag verdient den perfekten Look. Brautfrisuren und Styling für jeden Festtag.</p>
       </div>
-      <div class="svc">
+      <div class="svc" tabindex="0">
         <div class="svc-ico"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
         <h3>Typberatung</h3>
-        <p>Ehrliche Beratung, die zu Ihnen passt – damit Sie sich rundum wohlfühlen.</p>
+        <p>Ehrliche Beratung, die zu Ihnen passt, damit Sie sich rundum wohlfühlen.</p>
       </div>
     </div>
-    <p class="price-note">Jeder Kopf ist anders – deshalb berate ich Sie gerne individuell.<br><strong>Preise auf Anfrage</strong> – sprechen Sie mich einfach per WhatsApp oder telefonisch an.</p>
+    <p class="price-note">Jeder Kopf ist anders, deshalb berate ich Sie gerne individuell.<br><strong>Preise auf Anfrage:</strong> Sprechen Sie mich einfach per WhatsApp oder telefonisch an.</p>
   </div>
 </section>
 
@@ -655,6 +676,11 @@ footer{background:var(--espresso);color:rgba(248,241,234,.72);padding:60px 0 30p
     document.getElementById('year').textContent = new Date().getFullYear();
   })();
   function closeNav(){ document.getElementById('navlinks').classList.remove('open'); }
+
+  // Leistungskarten: per Tap/Klick hell schalten (für Touch-Geräte)
+  document.querySelectorAll('.svc').forEach(function(card){
+    card.addEventListener('click', function(){ this.classList.toggle('is-active'); });
+  });
 </script>
 
 </body>
